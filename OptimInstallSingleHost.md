@@ -162,7 +162,8 @@ C:\IBM\SQLLIB\BIN>db2licm -l
 Максимальное число ядер:          "16"
 Возможности:
 Предложение IBM DB2 Performance Management:           "Не лицензирован"
-IBM DB2 OEM High Capacity Feature:                    "Не лицензирован"```
+IBM DB2 OEM High Capacity Feature:                    "Не лицензирован"
+```
 
 
 
