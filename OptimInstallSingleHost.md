@@ -667,6 +667,51 @@ Optim (например, отдельно для разработки и экс�
 
 ## 3.4 Настройка и проверка Optim Designer
 
+После установки обновлений iFix к Optim Designer необходимо заменить
+файл `eclipse.ini` на рекомендованный вариант, поставляемый в файле
+`eclipse.OPDM-11.03.00.08-010.ini`. Файл `eclipse.ini` находится в
+каталоге `C:\IBM\InfoSphere\Optim\designer`. Ниже приведены команды по
+резервному копированию файла и замене его на рекомендованный вариант.
+Для выполнения указанных операций требуется запуск командного
+процессора `cmd.exe` с правами администратора.
+
+```
+C:\Windows\system32>cd C:\IBM\InfoSphere\Optim\designer
+
+C:\IBM\InfoSphere\Optim\designer>copy eclipse.ini eclipse.ini.original
+Скопировано файлов:         1.
+
+C:\IBM\InfoSphere\Optim\designer>copy eclipse.OPDM-11.03.00.08-010.ini eclipse.ini
+Заменить eclipse.ini [Yes (да)/No (нет)/All (все)]: Y
+Скопировано файлов:         1.
+
+C:\IBM\InfoSphere\Optim\designer>
+```
+
+Запуск Optim Designer производится с помощью ярлыка на рабочем столе
+либо в меню "Пуск". Внешний вид Optim Designer до выполнения настройки
+подключения к Optim Connection Manager приведён на снимке экрана ниже.
+
+![Optim Designer 1](images/optim-designer1.png)
+
+Для подключения к Optim Connection Manager необходимо шёлкнуть "мышью"
+в надпись "Click to log in...", и ввести параметры подключения.  Для
+доступа может использоваться преднастроенная учётная запись `admin` с
+паролем `admin`, редактирование учётных записей осуществляется в
+Web-интерфейсе Optim Connection Manager.
+
+![Optim Designer 2](images/optim-designer2.png)
+
+Строку подключения для базы данных репозитория Optim необходимо
+установить в локальный псевдоним соединения с соответствующей базой
+данных. В нашем случае база данных `optimdir` размещена локально, и её
+имя можно непосредственно указать в качестве строки соединения.
+
+![Optim Designer 3](images/optim-designer3.png)
+
+Optim Designer готов к использованию. Следующим этапом работы с этим
+компонентом является настройка подключений к источникам данных.
+
 
 ----
 
