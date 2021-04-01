@@ -25,6 +25,15 @@ Analyzer - IA). Инструменты управления метаданным
 * Information Server 11.7.
 
 
+# Официальные материалы по установке
+
+Рекомендуется дополнительно ознакомиться с официальными руководствами
+по планированию и установке:
+* [инструкции по обновлению и первичной установке Optim](https://www.ibm.com/support/pages/detailed-instructions-update-or-install-ibm-infosphere-optim-1130-latest-fix-pack);
+* [примечания к выпускам Optim](https://www.ibm.com/support/knowledgecenter/SSMLNW_11.3.0/com.ibm.nex.designer.doc/topics/Release_Notes.html);
+* [описание сценариев установки Optim](https://www.ibm.com/support/knowledgecenter/SSMLNW_11.3.0/com.ibm.nex.install.doc/topics/opinstall_installation_scenarios.html);
+
+
 # Системные требования
 
 Для установки требуется физический или виртуальный сервер,
@@ -60,15 +69,6 @@ Analyzer - IA). Инструменты управления метаданным
 `certUtil -hashfile ИмяФайла ТипХеша`.<br/>
 Поддерживаемые типы хеш-кодов включают:
 MD2, MD4, MD5, SHA1, SHA256, SHA384, SHA512.
-
-
-# Официальные материалы по установке
-
-Рекомендуется дополнительно ознакомиться с официальными руководствами
-по планированию и установке:
-* [инструкции по обновлению и первичной установке Optim](https://www.ibm.com/support/pages/detailed-instructions-update-or-install-ibm-infosphere-optim-1130-latest-fix-pack);
-* [примечания к выпускам Optim](https://www.ibm.com/support/knowledgecenter/SSMLNW_11.3.0/com.ibm.nex.designer.doc/topics/Release_Notes.html);
-* [описание сценариев установки Optim](https://www.ibm.com/support/knowledgecenter/SSMLNW_11.3.0/com.ibm.nex.install.doc/topics/opinstall_installation_scenarios.html);
 
 
 # Предлагаемый порядок установки
@@ -136,6 +136,34 @@ Information Server. Такая конфигурация не рекомендо�
   службы (системные сервисы) Db2;
 * создаётся экземпляр Db2, который по умолчанию настраивается
   для доступа через сетевой порт 50000.
+
+После завершения установки Db2 следует выполнить следующие операции:
+1. включить пользователя, от имени которого выполняется установка,
+   в группу `DB2ADMNS`;
+1. заново войти в систему (обеспечив обновление действующих прав
+   доступа);
+1. запустить из стартового меню программу "Командное окно DB2 - Администратор";
+1. установить в открывшемся консольном окне шрифт "Consolas" для
+   обеспечения корректного отображения кириллических символов;
+1. распаковать архив с лицензионным ключом в любой удобный каталог;
+1. применить лицензионный ключ, выполнив команду следующего вида:<br/>
+   `db2licm -a C:\Ditto\ese_o\db2\license\db2ese_o.lic`
+1. убедиться в успешном применении лицензионного ключа, выполнив
+   команду `db2licm -l` (см. пример вывода ниже).
+
+```
+C:\IBM\SQLLIB\BIN>db2licm -l
+Имя продукта:                     "DB2 Enterprise Server Edition"
+Тип лицензии:                                  "Ограниченный"
+Дата истечения срока:             "Постоянно"
+Идентификатор продукта:                        "db2ese"
+Информация о версии:              "11.1"
+Максимальный объем памяти (Гбайт):             "128"
+Максимальное число ядер:          "16"
+Возможности:
+Предложение IBM DB2 Performance Management:           "Не лицензирован"
+IBM DB2 OEM High Capacity Feature:                    "Не лицензирован"```
+
 
 
 # Шаг 2. Установка Optim
