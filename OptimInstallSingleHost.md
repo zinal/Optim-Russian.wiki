@@ -149,8 +149,14 @@ Information Server. Такая конфигурация не рекомендо�
 1. применить лицензионный ключ, выполнив команду следующего вида:<br/>
    `db2licm -a C:\Ditto\ese_o\db2\license\db2ese_o.lic`
 1. убедиться в успешном применении лицензионного ключа, выполнив
-   команду `db2licm -l` (см. пример вывода ниже).
+   команду `db2licm -l` (см. пример вывода ниже);
+1. выполнить следующую команду: `db2set DB2_FMP_COMM_HEAPSZ=131072`,
+   а затем выполнить перезапуск экземпляра Db2 командами `db2stop`
+   и `db2start`;
+1. создать базу данных каталога метаданных Optim, выполнив
+   следующую команду: `db2 create database optimdir pagesize 32 k`
 
+Пример вывода информации о лицензировании:
 ```
 C:\IBM\SQLLIB\BIN>db2licm -l
 Имя продукта:                     "DB2 Enterprise Server Edition"
@@ -165,6 +171,21 @@ C:\IBM\SQLLIB\BIN>db2licm -l
 IBM DB2 OEM High Capacity Feature:                    "Не лицензирован"
 ```
 
+Пример вывода команд настройки, перезапуска Db2, а также создания БД:
+```
+C:\IBM\SQLLIB\BIN>db2set DB2_FMP_COMM_HEAPSZ=131072
+
+C:\IBM\SQLLIB\BIN>db2stop
+01.04.2021 11:47:20     0   0   SQL1064N  Остановка менеджера баз данных успешно завершена.
+SQL1064N  Остановка менеджера баз данных успешно завершена.
+
+C:\IBM\SQLLIB\BIN>db2start
+01.04.2021 11:47:30     0   0   SQL1063N  Команда DB2START выполнена успешно.
+SQL1063N  Команда DB2START выполнена успешно.
+
+C:\IBM\SQLLIB\BIN>db2 create database optimdir pagesize 32 k
+DB20000I  Команда CREATE DATABASE выполнена успешно.
+```
 
 
 # Шаг 2. Установка Optim
