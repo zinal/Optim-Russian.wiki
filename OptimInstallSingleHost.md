@@ -356,7 +356,7 @@ iFix (как показано на снимке экрана ниже). Обно
 Дополнительные файлы дистрибутивов не требуются (установка программных
 компонентов была выполнена на предыдущем шаге).
 
-## Конфигурирование ядра Optim
+## 3.1 Конфигурирование ядра Optim
 
 Для конфигурирования ядра Optim выполняется запуск конфигурационной
 программы "Optim Configuration" с помощью ярлыка на рабочем столе либо
@@ -408,9 +408,9 @@ iFix (как показано на снимке экрана ниже). Обно
 
 ![Настройка ядра Optim 09](images/optimconf-09.png)
 
-В базе репозитория Optim обычно не рекомендуется хранение других видов
-информации, поэтому мы не создаём псевдонима (именованного
-подключения) для доступа к этой базе данных.
+В базе данных репозитория Optim обычно не рекомендуется хранение
+других видов информации, поэтому мы не создаём псевдонима
+(именованного подключения) для доступа к этой базе данных.
 
 ![Настройка ядра Optim 10](images/optimconf-10.png)
 
@@ -481,10 +481,53 @@ Processing" и установить максимальное разрешённ�
 
 ![Настройка ядра Optim 22](images/optimconf-22.png)
 
-## Настройка Web-приложений Optim
+
+## 3.2 Настройка Web-приложений Optim
+
+Для обеспечения автоматического запуска Web-приложений Optim при
+загрузке сервера необходимо настроить поставляемый в комплекте сервер
+приложений WAS CE для старта как сервиса Windows.
+
+[Официальная инструкция](https://www.ibm.com/support/knowledgecenter/SSMLQ4_11.3.0/com.ibm.nex.install.doc/topics/opinstall_enabling_management_server_as_windows_service.html)
+по настройке сервиса на английском языке есть в составе документации IBM Optim.
+
+Для настройки сервиса WAS CE на сервере должен быть установлен Microsoft®
+.NET Framework 3.5 или более поздней версии.
+
+Сразу после установки конфигурационные файлы программы управления
+сервисами Windows настроены в предположении, что сервер приложений
+WAS CE установлен в каталог
+`C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition`,
+что соответствует показанным на шаге 2 примерам настроек.  Если сервер
+приложений WAS CE установлен в другой каталог, необходимо
+скорректировать пути, заданные в файлах `appServerService.xml` и
+`optimService.bat`.
+
+Для настройки запуска сервера приложений WAS CE как сервиса необходимо:
+1. открыть командную строку `cmd.exe` с правами администратора
+сервера;
+1. перейти в подкаталог `bin` каталога установки сервера приложений
+WAS CE;
+1. выполнить команду `appServerService.exe install`
+
+Пример выполнения соответствующих команд приведён ниже:
+```
+C:\Users\zinal>cd C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition
+
+C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition>cd bin
+
+C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition\bin>appServerService.exe install
+
+C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition\bin>
+```
+
+В результате будет создан Windows-сервис `IBM InfoSphere Optim Application Server`:
+
+![сервис Web-приложений Optim](images/optim-webapp-winsvc.png)
 
 
-## Настройка и проверка Optim Designer
+
+## 3.3 Настройка и проверка Optim Designer
 
 
 ----
