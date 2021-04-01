@@ -33,6 +33,7 @@ Analyzer - IA). Инструменты управления метаданным
 * [примечания к выпускам Optim](https://www.ibm.com/support/knowledgecenter/SSMLNW_11.3.0/com.ibm.nex.designer.doc/topics/Release_Notes.html);
 * [описание сценариев установки Optim](https://www.ibm.com/support/knowledgecenter/SSMLNW_11.3.0/com.ibm.nex.install.doc/topics/opinstall_installation_scenarios.html);
 
+----
 
 # Системные требования
 
@@ -70,6 +71,7 @@ Analyzer - IA). Инструменты управления метаданным
 Поддерживаемые типы хеш-кодов включают:
 MD2, MD4, MD5, SHA1, SHA256, SHA384, SHA512.
 
+----
 
 # Предлагаемый порядок установки
 
@@ -90,6 +92,7 @@ Information Server. Такая конфигурация не рекомендо�
 практического использования, так как может осложнить процедуры
 применения пакетов обновлений Db2, Optim и Information Server.
 
+----
 
 # Шаг 1. Установка и первичная настройка Db2
 
@@ -153,8 +156,8 @@ Information Server. Такая конфигурация не рекомендо�
 1. выполнить следующую команду: `db2set DB2_FMP_COMM_HEAPSZ=131072`,
    а затем выполнить перезапуск экземпляра Db2 командами `db2stop`
    и `db2start`;
-1. создать базу данных каталога метаданных Optim, выполнив
-   следующую команду:<br/> `db2 create database optimdir pagesize 32 k`
+1. создать базу данных репозитория Optim, выполнив следующую команду:<br/>
+   `db2 create database optimdir pagesize 32 k`
 
 Пример вывода информации о лицензировании:
 ```
@@ -171,7 +174,7 @@ C:\IBM\SQLLIB\BIN>db2licm -l
 IBM DB2 OEM High Capacity Feature:                    "Не лицензирован"
 ```
 
-Пример вывода команд настройки, перезапуска Db2, а также создания БД:
+Пример вывода команд настройки, перезапуска Db2, а также создания базы данных:
 ```
 C:\IBM\SQLLIB\BIN>db2set DB2_FMP_COMM_HEAPSZ=131072
 
@@ -187,9 +190,24 @@ C:\IBM\SQLLIB\BIN>db2 create database optimdir pagesize 32 k
 DB20000I  Команда CREATE DATABASE выполнена успешно.
 ```
 
+По завершении процедуры установки Db2 распакованные дистрибутивы
+можно удалить.
+
+----
 
 # Шаг 2. Установка Optim
 
+Выполняется:
+1. Установка программы IBM Installation Manager
+1. Распаковка основного дистрибутива IBM Optim и файлов обновлений
+   к нему
+1. Запуск IBM Installation Manager и его настройка для использования
+   необходимого комплекта дистристрибутивов
+1. Установка программного обеспечения IBM Optim средствами IBM
+   Installation Manager
+1. Первичная настройка IBM Optim
+
+----
 
 # Шаг 3. Базовая настройка Optim
 
