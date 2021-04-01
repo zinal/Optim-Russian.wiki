@@ -207,6 +207,22 @@ DB20000I  Команда CREATE DATABASE выполнена успешно.
    Installation Manager
 1. Первичная настройка IBM Optim
 
+Необходимые файлы дистрибутивов:
+* `agent.installer.win32.win32.x86_64_1.9.1005.20210309_1755.zip` -
+  дистрибутив программы IBM Installation Manager;
+* `INFOSPOPTIM11.3WIN_EN.zip` - основной дистрибутив IBM Optim
+  версии 11.3 Fix Pack 4;
+* `OPDM-11.03.08-runtime_update.zip` - обновление 11.3 Fix Pack 8
+  для компонента Optim Designer;
+* `OPDM-11.03.08-designer_update.zip` - обновление 11.3 Fix Pack 8
+  для компонента Optim Designer;
+* `OPDM-11.03.08-wasce_update.zip` - обновление 11.3 Fix Pack 8
+  для компонента IBM WAS CE;
+* `OPDM-11.03.08-web_update.zip` - обновление 11.3 Fix Pack 8
+  для Web-модулей IBM Optim;
+* `OMOD-11.03.08-mod_update.zip` - обновление 11.3 Fix Pack 8
+  для компонента Optim Masking On Demand.
+
 ----
 
 # Шаг 3. Базовая настройка Optim
