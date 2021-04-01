@@ -154,7 +154,7 @@ Information Server. Такая конфигурация не рекомендо�
    а затем выполнить перезапуск экземпляра Db2 командами `db2stop`
    и `db2start`;
 1. создать базу данных каталога метаданных Optim, выполнив
-   следующую команду: `db2 create database optimdir pagesize 32 k`
+   следующую команду:<br/> `db2 create database optimdir pagesize 32 k`
 
 Пример вывода информации о лицензировании:
 ```
