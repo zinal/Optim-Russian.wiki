@@ -525,6 +525,39 @@ C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition\bin>
 
 ![сервис Web-приложений Optim](images/optim-webapp-winsvc.png)
 
+Первоначальный запуск сервиса может быть выполнен из оснастки Windows
+для управления сервисами, либо командой `appServerService.exe start`.
+
+Протоколы работы WAS CE при необходимости можно просмотреть в каталоге
+`C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition\var\log`.
+
+После запуска сервера приложений WAS CE необходимо открыть консоль
+управления сервера приложений. Это можно сделать, введя адрес
+`http://hostname:8080/console` в браузере, либо с помощью ярлыка
+"WAS-CE Console", который по умолчанию создаётся на рабочем столе.
+Первоначально для входа может использоваться логин `system` с паролем
+`manager`.
+
+В разделе "Console Navigation" необходимо выбрать раздел "Web App WARs",
+выбрать операцию "Uninstall" для приложения, обслуживающего путь "/optim",
+и подтвердить операцию удаления.
+
+![Удаление Optim WAR](images/optim-webapp-reinstall1.png)
+
+Далее в разделе "Console Navigation" необходимо выбрать раздел
+"Deployer", и выбрать для установки файл `optim.unified.web.app.war`,
+находящийся в каталоге `C:\IBM\InfoSphere\Optim\shared\web\app` (при
+использовании настроек, аналогичным указанных при установке на шаге 2).
+
+![Удаление Optim WAR](images/optim-webapp-reinstall2.png)
+
+Если для управления операциями Optim планируется использование
+[сервисного интерфейса](https://www.ibm.com/support/knowledgecenter/SSMLQ4_11.3.0/com.ibm.nex.interface.doc/topics/opinter_programming_service_interface.html),
+необходимо аналогичным образом (через раздел "Deployer") установить
+модуль `optim.service.interface.war`, размещённый в каталоге
+`C:\IBM\InfoSphere\Optim\shared\osi\app`. Инструкция по установке
+сервисного интерфейса также приведена
+[в документации](https://www.ibm.com/support/knowledgecenter/SSMLQ4_11.3.0/com.ibm.nex.install.doc/topics/opinstall_deploying_interface.html).
 
 
 ## 3.3 Настройка и проверка Optim Designer
