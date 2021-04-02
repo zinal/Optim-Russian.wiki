@@ -23,7 +23,7 @@ Analyzer - IA). Инструменты управления метаданным
 * Optim 11.3 Fix Pack 8;
 * Db2 11.1 Fix Pack 6;
 * Information Server 11.7;
-* Firefox 87.
+* Google Chrome 89.0.4389.114.
 
 
 # Официальные материалы по установке
