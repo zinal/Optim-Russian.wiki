@@ -101,7 +101,8 @@ Server.
 ![Product Selection](images/iis-install-06.png)
 
 Кластерная конфигурация не требуется для функционирования
-Information Server, в простейшем случае её необходимо отключить.
+Information Server, при установке минимально необходимой
+для работы IBM Optim системы она не используется.
 
 ![No Cluster](images/iis-install-08.png)
 
