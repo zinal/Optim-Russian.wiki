@@ -23,7 +23,7 @@
 * `OPDM-11.03.08-wasce_update.zip` - обновление 11.3 Fix Pack 8
   для компонента IBM WAS CE;
 * `OPDM-11.03.08-web_update.zip` - обновление 11.3 Fix Pack 8
-  для Web-модулей IBM Optim;
+  для Web-модулей IBM Optim.
 
 Лицензионные ключи:
 * `ISO_DPENT_ML_11.3MLEN.zip` - лицензионный ключ для активации
