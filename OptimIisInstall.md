@@ -105,6 +105,12 @@ Information Server, в простейшем случае её необходим
 
 ![No Cluster](images/iis-install-08.png)
 
+Поскольку база данных Db2 для развёртывания репозитория уже была
+установлена, выбираем опцию "Create the repository in an existing DB2
+instance on this computer."
+
+![Db2 Choice](images/iis-install-09.png)
+
 В запросах ввода паролей создаваемых технических учётных записей
 необходимо вводить пароли, соответствующие действующей парольной
 политике. Имена и пароли создаваемых технических учётных записей
@@ -114,3 +120,6 @@ Information Server, в простейшем случае её необходим
 * `dsadm` - учётная запись управления пакетным выполнением заданий;
 * `iauser` - учётная запись управления Information Analyzer.
 
+![Passwords](images/iis-install-10.png)
+
+![Passwords](images/iis-install-11.png)
