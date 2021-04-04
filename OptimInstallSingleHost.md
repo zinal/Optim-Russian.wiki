@@ -90,7 +90,10 @@ Information Server. Такая конфигурация не рекомендо�
      * [Настройка ядра Optim](OptimInitialConfig)
      * [Настройка Web-приложений Optim](OptimWebConfig)
      * [Настройка Optim Connection Manager и Optim Designer](OptimDesignerConfig)
-4. Установка Information Server.
+4. Установка Information Server
+     * [Установка Information Server из дистрибутива](OptimIisInstall)
+     * [Применение обновлений Information Server](OptimIisUpdate)
+     * [Первоначальная настройка Information Server](OptimIisConfig)
 5. Базовая настройка Information Server.
 6. Подключение источников данных к Optim.
 7. Подключение источников данных к Information Server.
