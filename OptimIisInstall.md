@@ -93,6 +93,18 @@ Server.
 
 ![Tier Selection](images/iis-install-05.png)
 
+При выборе состава устанавливаемых продуктов необходимо указать:
+* Information Analyzer;
+* Information Governance Catalog;
+* Metadata interchange agent and bridges.
+
+![Product Selection](images/iis-install-06.png)
+
+Кластерная конфигурация не требуется для функционирования
+Information Server, в простейшем случае её необходимо отключить.
+
+![No Cluster](images/iis-install-08.png)
+
 В запросах ввода паролей создаваемых технических учётных записей
 необходимо вводить пароли, соответствующие действующей парольной
 политике. Имена и пароли создаваемых технических учётных записей
