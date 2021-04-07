@@ -4,8 +4,10 @@
 загрузке сервера необходимо настроить поставляемый в комплекте сервер
 приложений WAS CE для старта как сервиса Windows.
 
-[Официальная инструкция](https://www.ibm.com/support/knowledgecenter/SSMLQ4_11.3.0/com.ibm.nex.install.doc/topics/opinstall_enabling_management_server_as_windows_service.html)
-по настройке сервиса на английском языке есть в составе документации IBM Optim.
+[Официальная
+инструкция](https://www.ibm.com/support/knowledgecenter/SSMLQ4_11.3.0/com.ibm.nex.install.doc/topics/opinstall_enabling_management_server_as_windows_service.html)
+по настройке сервиса Web-приложений Optim на английском языке есть в
+составе документации IBM Optim.
 
 Для настройки сервиса WAS CE на сервере должен быть установлен Microsoft®
 .NET Framework 3.5 или более поздней версии.
