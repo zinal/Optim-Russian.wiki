@@ -150,6 +150,7 @@ instance on this computer."
 
 ![Install Finisheed](images/iis-install-29.png)
 
-После завершения установки рекомендуется выполнить перезагрузку.
+После завершения установки рекомендуется выполнить перезагрузку
+сервера.
 
 Следующий этап - [установка обновлений Information Server](OptimIisUpdate).
