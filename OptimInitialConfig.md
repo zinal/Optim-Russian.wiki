@@ -125,3 +125,4 @@ Processing" и установить максимальное разрешённ�
 
 ![Настройка ядра Optim 22](images/optimconf-22.png)
 
+Следующий этап - [настройка Web-приложений Optim](OptimWebConfig).

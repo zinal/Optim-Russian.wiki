@@ -121,6 +121,35 @@ instance on this computer."
 * `dsadm` - учётная запись управления пакетным выполнением заданий;
 * `iauser` - учётная запись управления Information Analyzer.
 
-![Passwords](images/iis-install-10.png)
+![Passwords 1](images/iis-install-10.png)
 
-![Passwords](images/iis-install-11.png)
+![Passwords 2](images/iis-install-11.png)
+
+При выборе типа сервера приложений при построении среды для целей
+демонстрации и тестирования функций рекомендуется выбрать наиболее
+легковесный вариант - WebSphere Liberty Core.
+
+![AppServ 1](images/iis-install-12.png)
+
+Необходимо ввести и запомнить либо записать пароль администратора
+сервисов Information Server.
+
+![Passwords 3](images/iis-install-14.png)
+
+В минимальной конфигурации установка уровня микросервисов
+(Microservices Tier) не производится.
+
+![Microservices Selection](images/iis-install-15.png)
+
+На всех последующих шагах мастера настройки используются значения
+по умолчанию, за исключением паролей создаваемых пользователей,
+которые необходимо ввести в соответствующие поля.
+
+После проверки выполнения системных требований и подтверждения
+установки будет проведена инсталляция выбранных компонентов.
+
+![Install Finisheed](images/iis-install-29.png)
+
+После завершения установки рекомендуется выполнить перезагрузку.
+
+Следующий этап - [установка обновлений Information Server](OptimIisUpdate).

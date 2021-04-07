@@ -74,3 +74,5 @@ C:\IBM\InfoSphere\Optim\shared\WebSphere\AppServerCommunityEdition\bin>
 `C:\IBM\InfoSphere\Optim\shared\osi\app`. Инструкция по установке
 сервисного интерфейса также приведена
 [в документации](https://www.ibm.com/support/knowledgecenter/SSMLQ4_11.3.0/com.ibm.nex.install.doc/topics/opinstall_deploying_interface.html).
+
+Следующий этап - [настройка Optim Connection Manager и Optim Designer](OptimDesignerConfig).
